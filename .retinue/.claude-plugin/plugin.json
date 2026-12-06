@@ -1,0 +1,4 @@
+{
+  "name": "terminal",
+  "description": "Shared terminal: Ara and the user work together in one tmux session on a remote server over SSH (paramiko or the ssh binary)."
+}
